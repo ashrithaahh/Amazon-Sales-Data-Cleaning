@@ -1,0 +1,8 @@
+customer_id,name,age,city,purchase_amount
+1,Alice,25,Hyderabad,500
+2,Bob,30,Mumbai,700
+3,Charlie,,Delhi,450
+4,David,28,Hyderabad,500
+4,David,28,Hyderabad,500
+5,Eva,35,,900
+6,Frank,29,Chennai,
